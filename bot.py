@@ -283,20 +283,20 @@ def strip_html_tags(text: str) -> str:
 
 # ==================== CONFIG SECTION ====================
 
-BOT_TOKEN = "8757538163:AAGdQAop1WCwwke6ZHHfdN0vlpRmVOvP_nE"
-API_KEY = "mino_live_695fbf7d26806ee308a98866899f7607"  
+BOT_TOKEN = "8602176391:AAHaVGLuM45jJKR7yT5JCHERJg8uGvtPieQ"
+API_KEY = ""  
 BASE_URL = "https://mino-sms-panel.xyz"      
 
 # --- SYSTEM IDS & ADMINS ---
-ADMINS = [6995426618]
-OTP_GROUP_ID = -1003755567218
+ADMINS = [8988339528]
+OTP_GROUP_ID = -5192973959
 
 # --- SYSTEM LINKS & USERNAME SETTINGS ---
-DEFAULT_WELCOME_MESSAGE = f"{p_em('live')} <b>OTP BOOSTER V2</b> {p_em('live')}\n━━━━━━━━━━━━━━━━━━━━━━━━\n{p_em('status')} <b>START INSTANT OTP RECEPTION NOW!</b> {p_em('status')}\n━━━━━━━━━━━━━━━━━━━━━━━━"
-DEFAULT_OTP_GROUP_URL = "https://t.me/otpboosterv2"
-DEFAULT_CHANNEL_URL = "https://t.me/uniquemethod_404"
-DEFAULT_SUPPORT_USERNAME = "@BotAdmin007"
-FORCE_JOIN_CHANNELS = ["@uniquemethod_404"]
+DEFAULT_WELCOME_MESSAGE = f"{p_em('live')} <b>VOLT X OTP</b> {p_em('live')}\n━━━━━━━━━━━━━━━━━━━━━━━━\n{p_em('status')} <b>START INSTANT OTP RECEPTION NOW!</b> {p_em('status')}\n━━━━━━━━━━━━━━━━━━━━━━━━"
+DEFAULT_OTP_GROUP_URL = "https://t.me/+E5aAMPlaREIzNmU1"
+DEFAULT_CHANNEL_URL = "https://t.me/abrarhasanonfire"
+DEFAULT_SUPPORT_USERNAME = "@AbrarHasan1"
+FORCE_JOIN_CHANNELS = ["https://t.me/abrarhasanonfire"]
 
 # --- WITHDRAWAL & STATS LIMITS ---
 DEFAULT_MIN_WITHDRAW = 0.5
@@ -1673,7 +1673,7 @@ async def support_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
         f"{p_em('link')} <b>CLICK THE BUTTON BELOW TO CONTACT SUPPORT</b> {p_em('link')}"
     )
     keyboard = InlineKeyboardMarkup([
-        [rbtn("SUPPORT TEAM", "success", url=f"https://t.me/groupofmethodsupport", icon_custom_emoji_id=EMOJI_ID_MAP.get("msg"))],
+        [rbtn("SUPPORT TEAM", "success", url=f"https://t.me/AbrarHasan1", icon_custom_emoji_id=EMOJI_ID_MAP.get("msg"))],
         [rbtn("DEVELOPER", "primary", url="https://t.me/BotAdmin007", icon_custom_emoji_id=EMOJI_ID_MAP.get("link"))]
     ])
     await update.message.reply_text(support_text, reply_markup=keyboard, parse_mode="HTML")
@@ -1802,7 +1802,7 @@ async def monitor_loop(app):
 
                         group_msg = (
                             f"<b>━━━━━━━━━━━━━━━━━━━━━━━━</b>\n"
-                            f" {p_em('live')} <b>MINO LIVE OTP RECEIVED</b> {p_em('live')}\n"
+                            f" {p_em('live')} <b>NEW OTP RECEIVED</b> {p_em('live')}\n"
                             f"<b>━━━━━━━━━━━━━━━━━━━━━━━━</b>\n"
                             f"<blockquote><b>{p_em('setting')} App Service :</b> <code>{service_name.upper()}</code></blockquote>\n"
                             f"<blockquote><b>{p_em('get_number_btn')} Mobile No :</b> <code>{masked_number}</code></blockquote>\n"
