@@ -284,7 +284,7 @@ def strip_html_tags(text: str) -> str:
 # ==================== CONFIG SECTION ====================
 
 BOT_TOKEN = "8602176391:AAHaVGLuM45jJKR7yT5JCHERJg8uGvtPieQ"
-API_KEY = ""  
+API_KEY = "mino_live_695fbf7d26806ee308a98866899f7607"  
 BASE_URL = "https://mino-sms-panel.xyz"      
 
 # --- SYSTEM IDS & ADMINS ---
